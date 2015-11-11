@@ -1,1 +1,1 @@
-Welcome to the EpiPy wiki!
+Epipy is a Tool for fitting epidemic models.
