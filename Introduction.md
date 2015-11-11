@@ -1,3 +1,1 @@
-# Introduction
-
-Epipy is a Tool for fitting epidemic models.
+# How to use Epiy
